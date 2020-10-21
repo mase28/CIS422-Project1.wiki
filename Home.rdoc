@@ -16,7 +16,6 @@ Tests on code were performed during meetings so all teammates could see results,
 
 Second Meeting  Tuesday 10/6 (Medium: zoom) 
 * Goal: prepare for in-class presentation, demonstrate any accomplishments time-permitting
-* found out MO's roommate tested positive for COVID so we can no longer meet in person, since he must quarantine for two weeks
 * reviewed power-point for presentation in class, rehearsed reading key points off slides 
 * show GPX file's coordinates are successfully imported into the program 
 * successfully converted  GPX file to JSON in order to ** HANDlE READING THE OUTPUT??**
