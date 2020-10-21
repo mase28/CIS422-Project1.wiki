@@ -1,12 +1,10 @@
 Welcome to the CIS422-Project1 wiki! Happy October!
 Abbreviations used:
-BG- Bria Gray (author)
-MO- Mason Olson (author)
-SB - Shoshanah Bernhardt (author)
 ORS - Open Route Service
 
 Meetings
-1. First meeting Friday 10/2 Medium: in-person; Goal: establish procedures and roles
+
+First meeting Friday 10/2 Medium: in-person; Goal: establish procedures and roles
 * Decided overview for architectural steps of project: import GPX file, read coordinates from file, find turns and directions, find distance between turns, print data as output with distances beside turn directions
 * created powerpoint which established roles of team-members, build plan, & architecture
 * roles include repository manager, scheduler, **LOOK UP ON POWER POINT??**
@@ -16,40 +14,40 @@ Meetings
 From this meeting on, all meetings included author of recently composed code explaining what it does, why/how they did that
 Tests on code were performed during meetings so all teammates could see results, detect errors, try to debug, and learn from each-other's code.
 
-2. Second Meeting  Tuesday 10/6 (Medium: zoom) 
+Second Meeting  Tuesday 10/6 (Medium: zoom) 
 * Goal: prepare for in-class presentation, demonstrate any accomplishments time-permitting
 * found out MO's roommate tested positive for COVID so we can no longer meet in person, since he must quarantine for two weeks
 * reviewed power-point for presentation in class, rehearsed reading key points off slides 
-* MO screen-shared to show GPX file's coordinates are successfully imported into the program 
+* show GPX file's coordinates are successfully imported into the program 
 * successfully converted  GPX file to JSON in order to ** HANDlE READING THE OUTPUT??**
 * demonstrated driving directions from Open Route Service that seemed to complete the majority of the assignment
 * next steps: check Terms and Conditions of Open Route Service
 
-3. Third Meeting Wednesday 10/7 (Medium: zoom) 
+Third Meeting Wednesday 10/7 (Medium: zoom) 
 * Goal: Ensure that ORS is used legally, according to Terms & Conditions
 *determined that for at least a portion of the points in the input file, no Terms or Conditions are violated
 * determined that there may be a limit in the number of requests our program can legally perform, but the number of the limit is not given
 * showed route with directions
 * next steps: determine that Open Route Service gave the directions for the correct route, provided in GPX file; create a function that compares routes
 
-4. Fourth Meeting Friday 10/9th (Medium: zoom recorded)
+Fourth Meeting Friday 10/9th (Medium: zoom recorded)
 * Goal: Determine route that ORS gave directions for the correct route, using function written after previous meeting and demonstrating routes on maps
 * figured out that ORS modified the route from the GPX input file, in order to optimize the time traveled
 * trying to force ORS to give route for GPX input file
 * next steps: try to figure out how to write WHATISITCALLED?CONFIGURATION? part in flask, research & understand Universal Transverse Mercator in case ORS fails to give sought output
 
-5. Fifth Meeting Friday 10/16th (Medium: zoom recorded)
+Fifth Meeting Friday 10/16th (Medium: zoom recorded)
 *Goal: demonstrate issues with ORS, try Mapbox Routing Service, and suggest solutions 
 * demonstrate that the track ORS and other Route Services give deviates from input track, using SHAPELY AND MAPPLOT? to demonstrate
 * try to resolve issues with route services auto-optimizing routes against assignment instructions
 * next steps: continue trying with other route services, prepare & test code to incorporate UTM system in determining coordinates  
 
-6. Sixth Meeting Sunday 10/18th (Medium: zoom recorded)
+Sixth Meeting Sunday 10/18th (Medium: zoom recorded)
 * Goal: present research or accomplishments since weekend
 * Demonstrate issue with ORS is too many requests and too slow
 * next steps: research other route services to find one that allows for more or unlimited requests
 
-7. Seventh Meeting Tuesday 10/20th (Medium: zoom recorded)
+Seventh Meeting Tuesday 10/20th (Medium: zoom recorded)
 * Goal: resolve remaining confusion on progress made since pivot on Friday 10/16th, determine tasks remaining for final week before deadline
 * demonstrated directions given from Mapbox, a routing service which allows the first 100,000 requests for free
 * assigned remaining project requirements to team-members
