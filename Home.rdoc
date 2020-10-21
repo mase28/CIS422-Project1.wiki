@@ -25,7 +25,6 @@ Second Meeting  Tuesday 10/6 (Medium: zoom)
 
 Third Meeting Wednesday 10/7 (Medium: zoom) 
 * Goal: Ensure that ORS is used legally, according to Terms & Conditions
-*determined that for at least a portion of the points in the input file, no Terms or Conditions are violated
 * determined that there may be a limit in the number of requests our program can legally perform, but the number of the limit is not given
 * showed route with directions
 * next steps: determine that Open Route Service gave the directions for the correct route, provided in GPX file; create a function that compares routes
