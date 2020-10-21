@@ -19,8 +19,9 @@ Second Meeting  Tuesday 10/6 (Medium: zoom)
 * reviewed power-point for presentation in class, rehearsed reading key points off slides 
 * show GPX file's coordinates are successfully imported into the program 
 * successfully converted  GPX file to JSON in order to ** HANDlE READING THE OUTPUT??**
-* demonstrated driving directions from Open Route Service that seemed to complete the majority of the assignment
-* next steps: check Terms and Conditions of Open Route Service
+* demonstrated driving directions from ORS that seemed to complete the majority of the assignment
+* questioned whether ORS is doing too much of our assignment or if that's acceptable
+* next steps: ask instructor if we're allowed to ORS if it does that much; check Terms and Conditions of ORS 
 
 Third Meeting Wednesday 10/7 (Medium: zoom) 
 * Goal: Ensure that ORS is used legally, according to Terms & Conditions
