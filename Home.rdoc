@@ -18,7 +18,6 @@ Second Meeting  Tuesday 10/6th (Medium: zoom)
 * Goal: prepare for in-class presentation, demonstrate any accomplishments since Friday 10/2nd time-permitting
 * reviewed power-point for presentation in class, rehearsed reading key points off slides 
 * show GPX file's coordinates are successfully imported into the program 
-* successfully converted  GPX file to JSON in order to ** HANDlE READING THE OUTPUT??**
 * demonstrated driving directions from ORS that seemed to complete the majority of the assignment
 * questioned whether ORS is doing too much of our assignment or if that's acceptable
 * next steps: ask instructor if we're allowed to use ORS or if it does that much for us; check Terms and Conditions of ORS 
@@ -53,6 +52,11 @@ Seventh Meeting Tuesday 10/20th (Medium: zoom recorded)
 * determined remaining questions for instructor to ask in class right after the meeting
 
 
+Developer Logs:
+Thursday 10/1st-10/4th: considering approaches such as binary or Route Service, began to research whether Route Service would get directions and how to incorporate access to a route service into code
+Week 2- (10/5th-11th) successfully tested program using Open Route Service (ORS) for providing directions with turns and street-names, realize issues with ORS
+Week 3(10/12th - 18th) encountering problems such as too many requests made for ORS, plot maps that demonstrate Route Service gives directions for a route modified from input, research and try other Route Services especially mapbox
+Week 4(10/19th - 23rd) demonstrate Mapbox Routing Service gives almost desired directions except it skips a few directions, add mapboxDirections which allows far less requests in order to fill in the gaps of missing directions 
 
 
 
