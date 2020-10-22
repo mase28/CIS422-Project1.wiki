@@ -1,31 +1,31 @@
-Welcome to the CIS422-Project1 wiki! Happy October!
+Welcome to the CIS422-Project1 wiki!
 Abbreviations used:
 ORS - Open Route Service
 
 Meetings
 
-First meeting Friday 10/2 Medium: in-person; Goal: establish procedures and roles
+First meeting Friday 10/2nd Medium: in-person
+* Goal: establish procedures and roles
 * Decided overview for architectural steps of project: import GPX file, read coordinates from file, find turns and directions, find distance between turns, print data as output with distances beside turn directions
 * created powerpoint which established roles of team-members, build plan, & architecture
-* roles include repository manager, scheduler, **LOOK UP ON POWER POINT??**
+* roles include repository manager, scheduler, etc.
 * agreed upon trying Binary approach to determine turning points between streets
-* next steps: prepare for presentation on Tuesday 10/6th
+* next steps: rehearse for presentation on Tuesday 10/6th
 
-From this meeting on, all meetings included author of recently composed code explaining what it does, why/how they did that
-Tests on code were performed during meetings so all teammates could see results, detect errors, try to debug, and learn from each-other's code.
+From this meeting on, all meetings included author of recently composed code explaining what it does, why, and how they did that. Tests on code were performed during meetings so all teammates could see results, detect errors, try to debug, and learn from each-other's code.
 
-Second Meeting  Tuesday 10/6 (Medium: zoom) 
-* Goal: prepare for in-class presentation, demonstrate any accomplishments time-permitting
+Second Meeting  Tuesday 10/6th (Medium: zoom) 
+* Goal: prepare for in-class presentation, demonstrate any accomplishments since Friday 10/2nd time-permitting
 * reviewed power-point for presentation in class, rehearsed reading key points off slides 
 * show GPX file's coordinates are successfully imported into the program 
 * successfully converted  GPX file to JSON in order to ** HANDlE READING THE OUTPUT??**
 * demonstrated driving directions from ORS that seemed to complete the majority of the assignment
 * questioned whether ORS is doing too much of our assignment or if that's acceptable
-* next steps: ask instructor if we're allowed to ORS if it does that much; check Terms and Conditions of ORS 
+* next steps: ask instructor if we're allowed to use ORS or if it does that much for us; check Terms and Conditions of ORS 
 
 Third Meeting Wednesday 10/7 (Medium: zoom) 
 * Goal: Ensure that ORS is used legally, according to Terms & Conditions
-* determined that there may be a limit in the number of requests our program can legally perform, but the number of the limit is not given
+* determined that there may be a limit in the number of requests we can legally make, but the number of the limit is not given in Terms and Conditions
 * showed route with directions
 * next steps: determine that Open Route Service gave the directions for the correct route, provided in GPX file; create a function that compares routes
 
