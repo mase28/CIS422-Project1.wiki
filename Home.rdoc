@@ -47,7 +47,7 @@ Sixth Meeting Sunday 10/18th (Medium: zoom recorded)
 * next steps: research other route services to find one that allows for more or unlimited requests
 
 Seventh Meeting Tuesday 10/20th (Medium: zoom recorded)
-* Goal: resolve remaining confusion on progress made since pivot on Friday 10/16th, determine tasks remaining for final week before deadline
+* Goal: resolve remaining confusion on progress made since pivot away from ORS on Friday 10/16th, determine tasks remaining for final week before deadline
 * demonstrated directions given from Mapbox, a routing service which allows the first 100,000 requests for free
 * Directions from Mapbox are close to desired output but missing some directions according to desired output
 * assigned remaining project requirements to team-members
