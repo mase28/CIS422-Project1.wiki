@@ -35,7 +35,7 @@ Fourth Meeting Friday 10/9th (Medium: zoom recorded)
 * next steps: research and try to write code for configuration, research & understand Universal Transverse Mercator in case ORS fails to give sought output and in case team decides to pivot the approach, try to force ORS to compute directions for route as given in input file or seek other ways to obtain directions for correct route
 
 Fifth Meeting Friday 10/16th (Medium: zoom recorded)
-*Goal: demonstrate issues with ORS, try Mapbox Routing Service, and suggest solutions 
+* Goal: demonstrate issues with ORS, try Mapbox Routing Service, and suggest solutions 
 * demonstrate with graphs of coordinates and buffers around acceptable deviation, that the track ORS give deviates from input track 
 * try to resolve issues with route services auto-optimizing routes 
 * next steps: continue trying with other route services, prepare & test code to incorporate UTM system in determining coordinates  
