@@ -7,7 +7,7 @@ Meetings
 First meeting Friday 10/2nd Medium: in-person
 * Goal: establish procedures and roles
 * Decided overview for architectural steps of project: import GPX file, read coordinates from file, find turns and directions, find distance between turns, print data as output with distances beside turn directions
-* created powerpoint which established roles of team-members, build plan, & architecture
+* created powerpoint which established roles of team-members, build plan, architecture, goals with dates of intended completion
 * roles include repository manager, scheduler, etc.
 * agreed upon trying Binary approach to determine turning points between streets
 * next steps: rehearse for presentation on Tuesday 10/6th
