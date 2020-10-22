@@ -29,7 +29,7 @@ Third Meeting Wednesday 10/7 (Medium: zoom)
 * next steps: determine that Open Route Service gave the directions for the correct route, provided in GPX file; create a function that compares routes
 
 Fourth Meeting Friday 10/9th (Medium: zoom recorded)
-* Goal: Determine route that ORS gave directions for the correct route, using function written after previous meeting and demonstrating routes on maps
+* Goal: Determine whether route that ORS gave directions for is the correct route, as given in GPX input file
 * figured out that ORS modified the route from the GPX input file, in order to optimize the time traveled
 * trying to force ORS to give route for GPX input file
 * next steps: research and try to write code for configuration, research & understand Universal Transverse Mercator in case ORS fails to give sought output and in case team decides to pivot the approach
@@ -54,7 +54,7 @@ Seventh Meeting Tuesday 10/20th (Medium: zoom recorded)
 
 Developer Logs:
 Thursday 10/1st-10/4th: considering approaches such as binary or Route Service, began to research whether Route Service would get directions and how to incorporate access to a route service into code
-Week 2- (10/5th-11th) successfully tested program using Open Route Service (ORS) for providing directions with turns and street-names, realize issues with ORS
+Week 2- (10/5th-11th) successfully tested program using Open Route Service (ORS) for providing directions with turns and street-names, realize issues with ORS 
 Week 3(10/12th - 18th) encountering problems such as too many requests made for ORS, plot maps that demonstrate Route Service gives directions for a route modified from input, research and try other Route Services especially mapbox
 Week 4(10/19th - 23rd) demonstrate Mapbox Routing Service gives almost desired directions except it skips a few directions, add mapboxDirections which allows far less requests in order to fill in the gaps of missing directions 
 
