@@ -59,11 +59,14 @@ Final meeting Thursday 10/22nd (Medium: zoom recorded)
 * next steps: final editing and additions
 
 Developer Logs:
-Thursday 10/1st-10/4th: considering approaches such as binary or Route Service, began to research whether Route Service would get directions and how to incorporate access to a route service into code
-Week 2- (10/5th-11th) successfully tested program using Open Route Service (ORS) for providing directions with turns and street-names, realize issues with ORS 
-Week 3(10/12th - 18th) encountering problems such as too many requests made for ORS, plot maps that demonstrate Open Route Service gives directions for a route that ORS auto-modified from input, research and try other route services, particularly Mapbox
-Week 4(10/19th - 23rd) demonstrate Mapbox Routing Service gives almost desired directions except it skips a few directions, add mapboxDirections which allows far less requests in order to fill in the gaps of missing directions 
 
+Thursday 10/1st-10/4th: considering approaches such as binary or Route Service, began to research whether Route Service would get directions and how to incorporate access to a route service into code
+
+Week 2- (10/5th-11th) successfully tested program using Open Route Service (ORS) for providing directions with turns and street-names, realize issues with ORS 
+
+Week 3(10/12th - 18th) encountering problems such as too many requests made for ORS, plot maps that demonstrate Open Route Service gives directions for a route that ORS auto-modified from input, research and try other route services, particularly Mapbox
+
+Week 4(10/19th - 23rd) demonstrate Mapbox Routing Service gives almost desired directions except it skips a few directions, add MapboxDirections carefully so as not to exceed MapboxDirections request limits 
 
 
 
