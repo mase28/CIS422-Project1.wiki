@@ -20,19 +20,19 @@ Second Meeting  Tuesday 10/6th (Medium: zoom)
 * show GPX file's coordinates are successfully imported into the program 
 * demonstrated driving directions from ORS that seemed to complete the majority of the assignment
 * questioned whether ORS is doing too much of our assignment or if that's acceptable
-* next steps: ask instructor if we're allowed to use ORS or if it does that much for us; check Terms and Conditions of ORS 
+* next steps: ask instructor if we're allowed to use ORS while it does that much for us; check Terms and Conditions of ORS 
 
 Third Meeting Wednesday 10/7 (Medium: zoom) 
 * Goal: Ensure that ORS is used legally, according to Terms & Conditions
 * determined that there may be a limit in the number of requests we can legally make, but the number of the limit is not given in Terms and Conditions
-* showed route with directions
+* showed route with directions as output
 * next steps: determine that Open Route Service gave the directions for the correct route, provided in GPX file; create a function that compares routes
 
 Fourth Meeting Friday 10/9th (Medium: zoom recorded)
 * Goal: Determine route that ORS gave directions for the correct route, using function written after previous meeting and demonstrating routes on maps
 * figured out that ORS modified the route from the GPX input file, in order to optimize the time traveled
 * trying to force ORS to give route for GPX input file
-* next steps: try to figure out how to write WHATISITCALLED?CONFIGURATION? part in flask, research & understand Universal Transverse Mercator in case ORS fails to give sought output
+* next steps: research and try to write code for configuration, research & understand Universal Transverse Mercator in case ORS fails to give sought output and in case team decides to pivot the approach
 
 Fifth Meeting Friday 10/16th (Medium: zoom recorded)
 *Goal: demonstrate issues with ORS, try Mapbox Routing Service, and suggest solutions 
