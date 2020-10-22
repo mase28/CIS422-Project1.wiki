@@ -31,13 +31,13 @@ Third Meeting Wednesday 10/7 (Medium: zoom)
 Fourth Meeting Friday 10/9th (Medium: zoom recorded)
 * Goal: Determine whether route that ORS gave directions for is the correct route, as given in GPX input file
 * figured out that ORS modified the route from the GPX input file, in order to optimize the time traveled
-* trying to force ORS to give route for GPX input file
-* next steps: research and try to write code for configuration, research & understand Universal Transverse Mercator in case ORS fails to give sought output and in case team decides to pivot the approach
+* trying to force ORS to give route for GPX input file without modifying the route
+* next steps: research and try to write code for configuration, research & understand Universal Transverse Mercator in case ORS fails to give sought output and in case team decides to pivot the approach, try to force ORS to compute directions for route as given in input file or seek other ways to obtain directions for correct route
 
 Fifth Meeting Friday 10/16th (Medium: zoom recorded)
 *Goal: demonstrate issues with ORS, try Mapbox Routing Service, and suggest solutions 
-* demonstrate that the track ORS and other Route Services give deviates from input track, using SHAPELY AND MAPPLOT? to demonstrate
-* try to resolve issues with route services auto-optimizing routes against assignment instructions
+* demonstrate with graphs of coordinates and buffers around acceptable deviation, that the track ORS give deviates from input track 
+* try to resolve issues with route services auto-optimizing routes 
 * next steps: continue trying with other route services, prepare & test code to incorporate UTM system in determining coordinates  
 
 Sixth Meeting Sunday 10/18th (Medium: zoom recorded)
