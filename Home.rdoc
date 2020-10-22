@@ -31,14 +31,15 @@ Third Meeting Wednesday 10/7 (Medium: zoom)
 Fourth Meeting Friday 10/9th (Medium: zoom recorded)
 * Goal: Determine whether route that ORS gave directions for is the correct route, as given in GPX input file
 * figured out that ORS modified the route from the GPX input file, in order to optimize the time traveled
-* trying to force ORS to give route for GPX input file without modifying the route
+* trying to force ORS to give route for GPX input file without ORS auto-modifying the route
 * next steps: research and try to write code for configuration, research & understand Universal Transverse Mercator in case ORS fails to give sought output and in case team decides to pivot the approach, try to force ORS to compute directions for route as given in input file or seek other ways to obtain directions for correct route
 
 Fifth Meeting Friday 10/16th (Medium: zoom recorded)
-* Goal: demonstrate issues with ORS, try Mapbox Routing Service, and suggest solutions 
-* demonstrate with graphs of coordinates and buffers around acceptable deviation, that the track ORS give deviates from input track 
-* try to resolve issues with route services auto-optimizing routes 
-* next steps: continue trying with other route services, prepare & test code to incorporate UTM system in determining coordinates  
+* Goal: demonstrate issues with ORS, try Mapbox Routing Service, and suggest and try possible solutions 
+* demonstrate with graphs of coordinates, with buffers around acceptable deviation from coordinates of input file, that the track ORS give deviates from input track by extending beyond the buffer
+* try to resolve issues with auto-optimized routes 
+* discuss plan for configuration, how configuration-related code will accomplish configuration
+* next steps: continue trying to get directions for a route that is not auto-optimized through other route services, prepare & test code to incorporate UTM system in determining coordinates as a back-up plan  
 
 Sixth Meeting Sunday 10/18th (Medium: zoom recorded)
 * Goal: present research or accomplishments since weekend
@@ -48,14 +49,19 @@ Sixth Meeting Sunday 10/18th (Medium: zoom recorded)
 Seventh Meeting Tuesday 10/20th (Medium: zoom recorded)
 * Goal: resolve remaining confusion on progress made since pivot on Friday 10/16th, determine tasks remaining for final week before deadline
 * demonstrated directions given from Mapbox, a routing service which allows the first 100,000 requests for free
+* Directions from Mapbox are close to desired output but missing some directions according to desired output
 * assigned remaining project requirements to team-members
 * determined remaining questions for instructor to ask in class right after the meeting
+* next steps: resolve issues on Mapbox skipping turn directions, complete loose ends of project
 
+Final meeting Thursday 10/22nd (Medium: zoom recorded)
+* Goal: resolve any remaining questions among team members
+* next steps: final editing and additions
 
 Developer Logs:
 Thursday 10/1st-10/4th: considering approaches such as binary or Route Service, began to research whether Route Service would get directions and how to incorporate access to a route service into code
 Week 2- (10/5th-11th) successfully tested program using Open Route Service (ORS) for providing directions with turns and street-names, realize issues with ORS 
-Week 3(10/12th - 18th) encountering problems such as too many requests made for ORS, plot maps that demonstrate Route Service gives directions for a route modified from input, research and try other Route Services especially mapbox
+Week 3(10/12th - 18th) encountering problems such as too many requests made for ORS, plot maps that demonstrate Open Route Service gives directions for a route that ORS auto-modified from input, research and try other route services, particularly Mapbox
 Week 4(10/19th - 23rd) demonstrate Mapbox Routing Service gives almost desired directions except it skips a few directions, add mapboxDirections which allows far less requests in order to fill in the gaps of missing directions 
 
 
