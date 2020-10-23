@@ -1,4 +1,5 @@
-Welcome to the CIS422-Project1 wiki!
+((*PROJECT WIKI*))
+
 Abbreviations used:
 ORS - Open Route Service
 
@@ -56,14 +57,14 @@ Seventh Meeting Tuesday 10/20th (Medium: zoom recorded)
 
 Eighth meeting Thursday 10/22nd (Medium: zoom recorded)
 * Goal: resolve any remaining questions among team members
-Realized output excludes distances
-Try to figure out how to show distances that have been computed accurately
+* Realized output excludes distances
+* Try to figure out how to show distances that have been computed accurately
 * next steps: final editing and additions
 
 Final Meeting Friday 10/23rd (Medium: Zoom recorded)
-set up Heroku
-finish configuration
-final loose ends
+* Set up Heroku
+* Finish configuration
+* Tie up loose ends
 
 Developer Logs:
 
@@ -71,9 +72,9 @@ Thursday 10/1st-10/4th: considering approaches such as binary or Route Service, 
 
 Week 2- (10/5th-11th) successfully tested program using Open Route Service (ORS) for providing directions with turns and street-names, realize issues with ORS 
 
-Week 3(10/12th - 18th) encountering problems such as too many requests made for ORS, plot maps that demonstrate Open Route Service gives directions for a route that ORS auto-modified from input, research and try other route services, particularly Mapbox
+Week 3(10/12th - 18th) encountering problems such as too many requests made for Mapbox, plot maps that demonstrate Open Mapbox gives directions for a route that Mapbox auto-modified from input file, try to force Mapbox to not auto-optimize route and leave input route as-is
 
-Week 4(10/19th - 23rd) demonstrate Mapbox Routing Service gives almost desired directions except it skips a few directions, add MapboxDirections carefully so as not to exceed MapboxDirections request limits 
-
+Week 4(10/19th - 23rd) demonstrate Mapbox Routing Service gives almost desired directions except it skips a few directions, add MapboxDirections carefully so as not to exceed MapboxDirections request limits, fix skipped directions, add distances to output computed by sum-assignment operations 
+FINAL STEP: submit!
 
 
